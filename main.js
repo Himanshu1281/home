@@ -928,7 +928,7 @@
   const formStatus = $('#formStatus');
 
   // ⬇ Replace with your Apps Script Web App URL (see GOOGLE_SHEETS.md)
-  const SHEETS_URL = '';
+  const SHEETS_URL = 'https://script.google.com/macros/s/AKfycbzc-i8KlQOHInXk_C7vZtIk1xaU2mcTg256njuKCIAVrrgtgcsYKLImEhHntWNHzNwz/exec';
 
   function validate() {
     let ok = true;
